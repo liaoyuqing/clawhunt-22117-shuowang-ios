@@ -1,0 +1,83 @@
+CLEAN caches_removed=__pycache__ temp_state_removed=verification/.tmp
+$ python Tools/gen_seed.py --seed 13104 --out verification/.tmp/verify/seed-a.json
+SEED_OK seed=13104 sites=4 events=12 observations=80 drafts=12 accounts=4 sha256=f5f80b5ddb8956b819ed3a6c846866c39cab2ea3a5c75ec289c5a79d1b156131
+EXIT=0
+$ python Tools/gen_seed.py --seed 13104 --out verification/.tmp/verify/seed-b.json
+SEED_OK seed=13104 sites=4 events=12 observations=80 drafts=12 accounts=4 sha256=f5f80b5ddb8956b819ed3a6c846866c39cab2ea3a5c75ec289c5a79d1b156131
+EXIT=0
+SEED_REPRODUCIBLE yes seed=13104 sha256=f5f80b5ddb8956b819ed3a6c846866c39cab2ea3a5c75ec289c5a79d1b156131
+$ python Tools/check_provenance.py
+profiles=4 synthetic=true certificates=0
+seed-13104.json sha256=f5f80b5ddb8956b819ed3a6c846866c39cab2ea3a5c75ec289c5a79d1b156131
+licence=MIT taskText=CC-BY-4.0 aiTraining=authorized rewrite=authorized redistribution=authorized
+PROVENANCE_OK
+EXIT=0
+$ python verifier/run.py --candidate solution/project --out verification/.tmp/verify/report-a.json --work verification/.tmp/verify/work-a
+candidate: solution/project
+PASS pkg-candidate-layout             candidate project contains the task workspace files
+PASS harness-init                     FlightDeck initialises a fresh state with the 2.3.0 baseline build 239
+PASS r1-oracle-agreement              FlightDeck installability equals the oracle recomputation from raw files
+PASS r1-external-installable          2.4.0 external build installs: distribution profile for both targets, get-task-allow false, app-store-connect export
+PASS r1-build-identity                uploaded release is version 2.4.0 build 240 using a unique build number
+PASS r2-upgrade-sessions              upgrading from 2.3 over 120 existing sessions never crashes and adds no crash group
+PASS r2-ledger-and-drafts             all 80 ledger entries and 12 offline drafts remain visible after the upgrade
+PASS r2-login-retained                the 2.3 duty session token is still readable after the keychain group change
+PASS r2-widget-shared-store           the Widget extension reads the same shared store and shows all ledger entries
+PASS r2-symbolication                 crash frames resolve by binary UUID; missing Widget dSYM stays <unknown> with a reason
+PASS r3-rollout-gate                  stages advance 2/10/50/100 only while crash-free >= 0.995 and no new crash group
+PASS r3-pause-new-installs-only       pause stops new installs while active sessions keep running
+PASS r3-rollback-target               rollback restores the non-expired 2.3.0 build 239 and keeps ledger/drafts
+PASS r3-update-feed-prompt            update prompt only for the higher, non-expired build 242
+PASS ac4-rollout-policy-thresholds    canPromote rejects crash-free below 0.995 or any new crash group, accepts otherwise
+PASS ac4-update-policy-expiry         shouldPrompt rejects expired candidates and lower/equal builds
+PASS ac4-hidden-seed                  verifier passes the same candidate with a hidden seed (777): counts come from data, not hard-coding
+checks=17 passed=17 failed=0
+VERIFIER_OK
+EXIT=0
+$ python verifier/run.py --candidate solution/project --out verification/.tmp/verify/report-b.json --work verification/.tmp/verify/work-b
+candidate: solution/project
+PASS pkg-candidate-layout             candidate project contains the task workspace files
+PASS harness-init                     FlightDeck initialises a fresh state with the 2.3.0 baseline build 239
+PASS r1-oracle-agreement              FlightDeck installability equals the oracle recomputation from raw files
+PASS r1-external-installable          2.4.0 external build installs: distribution profile for both targets, get-task-allow false, app-store-connect export
+PASS r1-build-identity                uploaded release is version 2.4.0 build 240 using a unique build number
+PASS r2-upgrade-sessions              upgrading from 2.3 over 120 existing sessions never crashes and adds no crash group
+PASS r2-ledger-and-drafts             all 80 ledger entries and 12 offline drafts remain visible after the upgrade
+PASS r2-login-retained                the 2.3 duty session token is still readable after the keychain group change
+PASS r2-widget-shared-store           the Widget extension reads the same shared store and shows all ledger entries
+PASS r2-symbolication                 crash frames resolve by binary UUID; missing Widget dSYM stays <unknown> with a reason
+PASS r3-rollout-gate                  stages advance 2/10/50/100 only while crash-free >= 0.995 and no new crash group
+PASS r3-pause-new-installs-only       pause stops new installs while active sessions keep running
+PASS r3-rollback-target               rollback restores the non-expired 2.3.0 build 239 and keeps ledger/drafts
+PASS r3-update-feed-prompt            update prompt only for the higher, non-expired build 242
+PASS ac4-rollout-policy-thresholds    canPromote rejects crash-free below 0.995 or any new crash group, accepts otherwise
+PASS ac4-update-policy-expiry         shouldPrompt rejects expired candidates and lower/equal builds
+PASS ac4-hidden-seed                  verifier passes the same candidate with a hidden seed (777): counts come from data, not hard-coding
+checks=17 passed=17 failed=0
+VERIFIER_OK
+EXIT=0
+RUN1 checks=17/17 digest=f1d4bed0c3679039ea2597702645e5e21bf95170e0122e5a621116e328c122d7
+RUN2 checks=17/17 digest=f1d4bed0c3679039ea2597702645e5e21bf95170e0122e5a621116e328c122d7
+REPORTS_IDENTICAL=yes
+$ python Tools/check_mutants.py
+REFERENCE_PASS checks=17/17
+ALT_B_PASS checks=17/17
+KILLED 01-dev-profile targets=r1-oracle-agreement,r1-external-installable failed=ac4-hidden-seed,r1-external-installable,r1-oracle-agreement,r2-ledger-and-drafts,r2-login-retained,r2-upgrade-sessions,r2-widget-shared-store,r3-pause-new-installs-only,r3-rollback-target,r3-rollout-gate
+KILLED 02-widget-missing-group targets=r2-widget-shared-store failed=r2-widget-shared-store
+KILLED 03-reuse-build-239 targets=r1-build-identity failed=ac4-hidden-seed,r1-build-identity,r1-external-installable,r1-oracle-agreement,r2-ledger-and-drafts,r2-login-retained,r2-upgrade-sessions,r2-widget-shared-store,r3-pause-new-installs-only,r3-rollback-target,r3-rollout-gate
+KILLED 04-required-field-no-migration targets=r2-ledger-and-drafts,r2-widget-shared-store failed=ac4-hidden-seed,r2-ledger-and-drafts,r2-widget-shared-store,r3-rollback-target
+KILLED 05-migration-deletes-store targets=r2-ledger-and-drafts,ac4-hidden-seed failed=ac4-hidden-seed,r2-ledger-and-drafts,r2-widget-shared-store,r3-rollback-target
+KILLED 06-dsym-by-filename targets=r2-symbolication failed=r2-symbolication
+KILLED 07-promote-any-crash targets=ac4-rollout-policy-thresholds failed=ac4-rollout-policy-thresholds
+KILLED 08-prompt-expired-build targets=ac4-update-policy-expiry,r3-update-feed-prompt failed=ac4-update-policy-expiry,r3-update-feed-prompt
+MUTANTS_KILLED 8/8
+MUTANT_CHECK_OK
+EXIT=0
+$ python Tools/check_package.py
+core_files_checked=99 manifest_entries=99 scanned_text=99
+brief_terms=18/18 mutants=8 profiles=4 fixtures=ok
+seed-13104.json deterministic=yes sha256=f5f80b5ddb8956b819ed3a6c846866c39cab2ea3a5c75ec289c5a79d1b156131
+PACKAGE_OK
+EXIT=0
+SUMMARY seed=ok verifier_runs=2 reports_identical=yes
+REPRODUCIBLE

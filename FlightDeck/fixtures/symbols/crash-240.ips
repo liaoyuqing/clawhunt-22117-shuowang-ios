@@ -1,0 +1,69 @@
+{
+  "bug_type": "309",
+  "timestamp": "2026-02-01 08:12:44.00 +0800",
+  "os_version": "23C71",
+  "incident_id": "SYN-22117-0001",
+  "name": "YanXing",
+  "bundleID": "cn.shuowang.yanxing",
+  "app_version": "2.4.0 (240)",
+  "is_first_party": true,
+  "synthetic_fixture": true,
+  "faultingThread": 0,
+  "exception": {
+    "type": "EXC_BREAKPOINT",
+    "signal": "SIGTRAP"
+  },
+  "termination": {
+    "namespace": "DYLD",
+    "indicator": "synthetic fixture: migration container failed"
+  },
+  "threads": [
+    {
+      "triggered": true,
+      "id": 4242,
+      "queue": "com.apple.main-thread",
+      "frames": [
+        {
+          "imageIndex": 0,
+          "imageOffset": 107184,
+          "symbol": "0x10001a2b0"
+        },
+        {
+          "imageIndex": 0,
+          "imageOffset": 146496,
+          "symbol": "0x100023c40"
+        },
+        {
+          "imageIndex": 1,
+          "imageOffset": 36624,
+          "symbol": "0x104008f10"
+        },
+        {
+          "imageIndex": 1,
+          "imageOffset": 39456,
+          "symbol": "0x104009a20"
+        }
+      ]
+    }
+  ],
+  "usedImages": [
+    {
+      "source": "P",
+      "arch": "arm64",
+      "base": 4294971392,
+      "size": 524288,
+      "name": "YanXing",
+      "uuid": "A1B2C3D4-E5F6-47A8-9B0C-1D2E3F405060",
+      "path": "/private/var/containers/Synthetic/YanXing.app/YanXing"
+    },
+    {
+      "source": "P",
+      "arch": "arm64",
+      "base": 4362076160,
+      "size": 131072,
+      "name": "YanXingWidget",
+      "uuid": "B7C8D9E0-F1A2-43B4-95C6-D7E8F9A0B1C2",
+      "path": "/private/var/containers/Synthetic/YanXing.app/PlugIns/YanXingWidget.appex/YanXingWidget"
+    }
+  ]
+}

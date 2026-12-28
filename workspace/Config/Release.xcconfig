@@ -1,0 +1,10 @@
+// YanXing 2.4.0 外测发布通道。FlightDeck 以本文件作为签名、导出方式与版本号的唯一来源。
+// Xcode 中 Release 配置同样以本文件为 base configuration。
+DEVELOPMENT_TEAM = SWK7A2M9Q4
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = Apple Distribution
+YANXING_PROFILE = YanXing_Dev
+WIDGET_PROFILE = YanXingWidget_Dev
+EXPORT_METHOD = development
+MARKETING_VERSION = 2.4.0
+CURRENT_PROJECT_VERSION = 239

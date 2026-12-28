@@ -1,0 +1,8 @@
+{
+  "name": "08-prompt-expired-build",
+  "defect": "UpdatePolicy.shouldPrompt prompts for an expired higher build after rollback.",
+  "kills": [
+    "ac4-update-policy-expiry",
+    "r3-update-feed-prompt"
+  ]
+}

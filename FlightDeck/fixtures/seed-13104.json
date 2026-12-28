@@ -1,0 +1,963 @@
+{
+  "accounts": [
+    {
+      "email": "duty-01@shuowang.example",
+      "handle": "duty-01",
+      "role": "值班员"
+    },
+    {
+      "email": "duty-02@shuowang.example",
+      "handle": "duty-02",
+      "role": "复核员"
+    },
+    {
+      "email": "duty-03@shuowang.example",
+      "handle": "duty-03",
+      "role": "馆员"
+    },
+    {
+      "email": "duty-04@shuowang.example",
+      "handle": "duty-04",
+      "role": "讲解员"
+    }
+  ],
+  "drafts": [
+    {
+      "body": "离线草稿 #01，待联网后归档。观测点：北岭观测台。",
+      "id": "draft-01",
+      "title": "掩入前的云量复核",
+      "updatedAt": "2026-01-12T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #02，待联网后归档。观测点：朔望馆穹顶。",
+      "id": "draft-02",
+      "title": "出掩时刻三组对时",
+      "updatedAt": "2026-01-13T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #03，待联网后归档。观测点：沧澜湿地。",
+      "id": "draft-03",
+      "title": "导星镜重新平衡",
+      "updatedAt": "2026-01-14T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #04，待联网后归档。观测点：栖鸦山垭。",
+      "id": "draft-04",
+      "title": "北岭东侧遮挡评估",
+      "updatedAt": "2026-01-15T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #05，待联网后归档。观测点：北岭观测台。",
+      "id": "draft-05",
+      "title": "湿地湿度记录补记",
+      "updatedAt": "2026-01-16T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #06，待联网后归档。观测点：朔望馆穹顶。",
+      "id": "draft-06",
+      "title": "山垭风速记录",
+      "updatedAt": "2026-01-17T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #07，待联网后归档。观测点：沧澜湿地。",
+      "id": "draft-07",
+      "title": "穹顶开合记录",
+      "updatedAt": "2026-01-18T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #08，待联网后归档。观测点：栖鸦山垭。",
+      "id": "draft-08",
+      "title": "观测员交接草稿",
+      "updatedAt": "2026-01-19T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #09，待联网后归档。观测点：北岭观测台。",
+      "id": "draft-09",
+      "title": "相机电池清单",
+      "updatedAt": "2026-01-20T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #10，待联网后归档。观测点：朔望馆穹顶。",
+      "id": "draft-10",
+      "title": "目视极限星等草测",
+      "updatedAt": "2026-01-21T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #11，待联网后归档。观测点：沧澜湿地。",
+      "id": "draft-11",
+      "title": "掩星计时器校验",
+      "updatedAt": "2026-01-22T13:00:00Z"
+    },
+    {
+      "body": "离线草稿 #12，待联网后归档。观测点：栖鸦山垭。",
+      "id": "draft-12",
+      "title": "下月排班草案",
+      "updatedAt": "2026-01-23T13:00:00Z"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-01-12T11:00:00Z",
+      "id": "evt-01",
+      "kind": "occultation",
+      "magnitude": 1.07,
+      "name": "月掩心宿二",
+      "siteID": "site-beiling"
+    },
+    {
+      "date": "2026-01-15T11:00:00Z",
+      "id": "evt-02",
+      "kind": "occultation",
+      "magnitude": 1.02,
+      "name": "月掩角宿一",
+      "siteID": "site-shuowang"
+    },
+    {
+      "date": "2026-01-18T11:00:00Z",
+      "id": "evt-03",
+      "kind": "occultation",
+      "magnitude": 0.72,
+      "name": "月掩毕宿五",
+      "siteID": "site-canglan"
+    },
+    {
+      "date": "2026-01-21T11:00:00Z",
+      "id": "evt-04",
+      "kind": "occultation",
+      "magnitude": 0.66,
+      "name": "月掩轩辕十四",
+      "siteID": "site-qiya"
+    },
+    {
+      "date": "2026-01-24T11:00:00Z",
+      "id": "evt-05",
+      "kind": "occultation",
+      "magnitude": 1.67,
+      "name": "月掩北河三",
+      "siteID": "site-beiling"
+    },
+    {
+      "date": "2026-01-27T11:00:00Z",
+      "id": "evt-06",
+      "kind": "occultation",
+      "magnitude": 0.76,
+      "name": "月掩织女一",
+      "siteID": "site-shuowang"
+    },
+    {
+      "date": "2026-01-30T11:00:00Z",
+      "id": "evt-07",
+      "kind": "occultation",
+      "magnitude": 0.39,
+      "name": "月掩河鼓二",
+      "siteID": "site-canglan"
+    },
+    {
+      "date": "2026-02-02T11:00:00Z",
+      "id": "evt-08",
+      "kind": "occultation",
+      "magnitude": 0.52,
+      "name": "月掩天关",
+      "siteID": "site-qiya"
+    },
+    {
+      "date": "2026-02-05T11:00:00Z",
+      "id": "evt-09",
+      "kind": "occultation",
+      "magnitude": 1.37,
+      "name": "月掩五车二",
+      "siteID": "site-beiling"
+    },
+    {
+      "date": "2026-02-08T11:00:00Z",
+      "id": "evt-10",
+      "kind": "occultation",
+      "magnitude": 1.5,
+      "name": "月掩娄宿三",
+      "siteID": "site-shuowang"
+    },
+    {
+      "date": "2026-02-11T11:00:00Z",
+      "id": "evt-11",
+      "kind": "occultation",
+      "magnitude": 0.37,
+      "name": "月掩氐宿一",
+      "siteID": "site-canglan"
+    },
+    {
+      "date": "2026-02-14T11:00:00Z",
+      "id": "evt-12",
+      "kind": "occultation",
+      "magnitude": 1.22,
+      "name": "月掩虚宿一",
+      "siteID": "site-qiya"
+    }
+  ],
+  "generatedBy": "Tools/gen_seed.py",
+  "keychain": {
+    "accessGroup": "SWK7A2M9Q4.cn.shuowang.yanxing",
+    "account": "duty-01",
+    "service": "cn.shuowang.yanxing.session",
+    "token": "SYNTHETIC-SESSION-cb1fd67b"
+  },
+  "legacyStore": {
+    "appGroup": "group.cn.shuowang.yanxing",
+    "observationsUseNoteField": true,
+    "storeVersion": "2.3.0"
+  },
+  "observations": [
+    {
+      "eventID": "evt-01",
+      "id": "obs-0001",
+      "note": "月掩心宿二 观测记录 #01：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-12T11:37:00Z",
+      "observer": "值班员甲",
+      "rating": 5,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0002",
+      "note": "月掩角宿一 观测记录 #02：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-15T12:14:00Z",
+      "observer": "值班员乙",
+      "rating": 2,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0003",
+      "note": "月掩毕宿五 观测记录 #03：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-18T12:51:00Z",
+      "observer": "值班员丙",
+      "rating": 4,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0004",
+      "note": "月掩轩辕十四 观测记录 #04：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-21T13:28:00Z",
+      "observer": "值班员丁",
+      "rating": 1,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0005",
+      "note": "月掩北河三 观测记录 #05：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-24T14:05:00Z",
+      "observer": "值班员甲",
+      "rating": 3,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0006",
+      "note": "月掩织女一 观测记录 #06：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-27T14:42:00Z",
+      "observer": "值班员乙",
+      "rating": 5,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0007",
+      "note": "月掩河鼓二 观测记录 #07：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-30T15:19:00Z",
+      "observer": "值班员丙",
+      "rating": 2,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0008",
+      "note": "月掩天关 观测记录 #08：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-02T15:56:00Z",
+      "observer": "值班员丁",
+      "rating": 4,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-09",
+      "id": "obs-0009",
+      "note": "月掩五车二 观测记录 #09：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-05T16:33:00Z",
+      "observer": "值班员甲",
+      "rating": 1,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-10",
+      "id": "obs-0010",
+      "note": "月掩娄宿三 观测记录 #10：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-08T17:10:00Z",
+      "observer": "值班员乙",
+      "rating": 3,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-11",
+      "id": "obs-0011",
+      "note": "月掩氐宿一 观测记录 #11：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-11T17:47:00Z",
+      "observer": "值班员丙",
+      "rating": 5,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-12",
+      "id": "obs-0012",
+      "note": "月掩虚宿一 观测记录 #12：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-14T18:24:00Z",
+      "observer": "值班员丁",
+      "rating": 2,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-01",
+      "id": "obs-0013",
+      "note": "月掩心宿二 观测记录 #13：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-12T19:01:00Z",
+      "observer": "值班员甲",
+      "rating": 4,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0014",
+      "note": "月掩角宿一 观测记录 #14：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-15T19:38:00Z",
+      "observer": "值班员乙",
+      "rating": 1,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0015",
+      "note": "月掩毕宿五 观测记录 #15：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-18T20:15:00Z",
+      "observer": "值班员丙",
+      "rating": 3,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0016",
+      "note": "月掩轩辕十四 观测记录 #16：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-21T20:52:00Z",
+      "observer": "值班员丁",
+      "rating": 5,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0017",
+      "note": "月掩北河三 观测记录 #17：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-24T21:29:00Z",
+      "observer": "值班员甲",
+      "rating": 2,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0018",
+      "note": "月掩织女一 观测记录 #18：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-27T22:06:00Z",
+      "observer": "值班员乙",
+      "rating": 4,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0019",
+      "note": "月掩河鼓二 观测记录 #19：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-30T22:43:00Z",
+      "observer": "值班员丙",
+      "rating": 1,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0020",
+      "note": "月掩天关 观测记录 #20：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-02T23:20:00Z",
+      "observer": "值班员丁",
+      "rating": 3,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-09",
+      "id": "obs-0021",
+      "note": "月掩五车二 观测记录 #21：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-05T23:57:00Z",
+      "observer": "值班员甲",
+      "rating": 5,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-10",
+      "id": "obs-0022",
+      "note": "月掩娄宿三 观测记录 #22：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-09T00:34:00Z",
+      "observer": "值班员乙",
+      "rating": 2,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-11",
+      "id": "obs-0023",
+      "note": "月掩氐宿一 观测记录 #23：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-12T01:11:00Z",
+      "observer": "值班员丙",
+      "rating": 4,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-12",
+      "id": "obs-0024",
+      "note": "月掩虚宿一 观测记录 #24：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-15T01:48:00Z",
+      "observer": "值班员丁",
+      "rating": 1,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-01",
+      "id": "obs-0025",
+      "note": "月掩心宿二 观测记录 #25：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-13T02:25:00Z",
+      "observer": "值班员甲",
+      "rating": 3,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0026",
+      "note": "月掩角宿一 观测记录 #26：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-16T03:02:00Z",
+      "observer": "值班员乙",
+      "rating": 5,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0027",
+      "note": "月掩毕宿五 观测记录 #27：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-19T03:39:00Z",
+      "observer": "值班员丙",
+      "rating": 2,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0028",
+      "note": "月掩轩辕十四 观测记录 #28：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-22T04:16:00Z",
+      "observer": "值班员丁",
+      "rating": 4,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0029",
+      "note": "月掩北河三 观测记录 #29：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-25T04:53:00Z",
+      "observer": "值班员甲",
+      "rating": 1,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0030",
+      "note": "月掩织女一 观测记录 #30：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-28T05:30:00Z",
+      "observer": "值班员乙",
+      "rating": 3,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0031",
+      "note": "月掩河鼓二 观测记录 #31：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-31T06:07:00Z",
+      "observer": "值班员丙",
+      "rating": 5,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0032",
+      "note": "月掩天关 观测记录 #32：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-03T06:44:00Z",
+      "observer": "值班员丁",
+      "rating": 2,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-09",
+      "id": "obs-0033",
+      "note": "月掩五车二 观测记录 #33：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-06T07:21:00Z",
+      "observer": "值班员甲",
+      "rating": 4,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-10",
+      "id": "obs-0034",
+      "note": "月掩娄宿三 观测记录 #34：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-09T07:58:00Z",
+      "observer": "值班员乙",
+      "rating": 1,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-11",
+      "id": "obs-0035",
+      "note": "月掩氐宿一 观测记录 #35：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-12T08:35:00Z",
+      "observer": "值班员丙",
+      "rating": 3,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-12",
+      "id": "obs-0036",
+      "note": "月掩虚宿一 观测记录 #36：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-15T09:12:00Z",
+      "observer": "值班员丁",
+      "rating": 5,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-01",
+      "id": "obs-0037",
+      "note": "月掩心宿二 观测记录 #37：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-13T09:49:00Z",
+      "observer": "值班员甲",
+      "rating": 2,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0038",
+      "note": "月掩角宿一 观测记录 #38：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-16T10:26:00Z",
+      "observer": "值班员乙",
+      "rating": 4,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0039",
+      "note": "月掩毕宿五 观测记录 #39：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-19T11:03:00Z",
+      "observer": "值班员丙",
+      "rating": 1,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0040",
+      "note": "月掩轩辕十四 观测记录 #40：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-22T11:40:00Z",
+      "observer": "值班员丁",
+      "rating": 3,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0041",
+      "note": "月掩北河三 观测记录 #41：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-25T12:17:00Z",
+      "observer": "值班员甲",
+      "rating": 5,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0042",
+      "note": "月掩织女一 观测记录 #42：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-28T12:54:00Z",
+      "observer": "值班员乙",
+      "rating": 2,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0043",
+      "note": "月掩河鼓二 观测记录 #43：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-31T13:31:00Z",
+      "observer": "值班员丙",
+      "rating": 4,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0044",
+      "note": "月掩天关 观测记录 #44：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-03T14:08:00Z",
+      "observer": "值班员丁",
+      "rating": 1,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-09",
+      "id": "obs-0045",
+      "note": "月掩五车二 观测记录 #45：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-06T14:45:00Z",
+      "observer": "值班员甲",
+      "rating": 3,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-10",
+      "id": "obs-0046",
+      "note": "月掩娄宿三 观测记录 #46：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-09T15:22:00Z",
+      "observer": "值班员乙",
+      "rating": 5,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-11",
+      "id": "obs-0047",
+      "note": "月掩氐宿一 观测记录 #47：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-12T15:59:00Z",
+      "observer": "值班员丙",
+      "rating": 2,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-12",
+      "id": "obs-0048",
+      "note": "月掩虚宿一 观测记录 #48：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-15T16:36:00Z",
+      "observer": "值班员丁",
+      "rating": 4,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-01",
+      "id": "obs-0049",
+      "note": "月掩心宿二 观测记录 #49：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-13T17:13:00Z",
+      "observer": "值班员甲",
+      "rating": 1,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0050",
+      "note": "月掩角宿一 观测记录 #50：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-16T17:50:00Z",
+      "observer": "值班员乙",
+      "rating": 3,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0051",
+      "note": "月掩毕宿五 观测记录 #51：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-19T18:27:00Z",
+      "observer": "值班员丙",
+      "rating": 5,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0052",
+      "note": "月掩轩辕十四 观测记录 #52：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-22T19:04:00Z",
+      "observer": "值班员丁",
+      "rating": 2,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0053",
+      "note": "月掩北河三 观测记录 #53：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-25T19:41:00Z",
+      "observer": "值班员甲",
+      "rating": 4,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0054",
+      "note": "月掩织女一 观测记录 #54：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-28T20:18:00Z",
+      "observer": "值班员乙",
+      "rating": 1,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0055",
+      "note": "月掩河鼓二 观测记录 #55：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-31T20:55:00Z",
+      "observer": "值班员丙",
+      "rating": 3,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0056",
+      "note": "月掩天关 观测记录 #56：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-03T21:32:00Z",
+      "observer": "值班员丁",
+      "rating": 5,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-09",
+      "id": "obs-0057",
+      "note": "月掩五车二 观测记录 #57：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-06T22:09:00Z",
+      "observer": "值班员甲",
+      "rating": 2,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-10",
+      "id": "obs-0058",
+      "note": "月掩娄宿三 观测记录 #58：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-09T22:46:00Z",
+      "observer": "值班员乙",
+      "rating": 4,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-11",
+      "id": "obs-0059",
+      "note": "月掩氐宿一 观测记录 #59：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-12T23:23:00Z",
+      "observer": "值班员丙",
+      "rating": 1,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-12",
+      "id": "obs-0060",
+      "note": "月掩虚宿一 观测记录 #60：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-16T00:00:00Z",
+      "observer": "值班员丁",
+      "rating": 3,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-01",
+      "id": "obs-0061",
+      "note": "月掩心宿二 观测记录 #61：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-14T00:37:00Z",
+      "observer": "值班员甲",
+      "rating": 5,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0062",
+      "note": "月掩角宿一 观测记录 #62：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-17T01:14:00Z",
+      "observer": "值班员乙",
+      "rating": 2,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0063",
+      "note": "月掩毕宿五 观测记录 #63：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-20T01:51:00Z",
+      "observer": "值班员丙",
+      "rating": 4,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0064",
+      "note": "月掩轩辕十四 观测记录 #64：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-23T02:28:00Z",
+      "observer": "值班员丁",
+      "rating": 1,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0065",
+      "note": "月掩北河三 观测记录 #65：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-26T03:05:00Z",
+      "observer": "值班员甲",
+      "rating": 3,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0066",
+      "note": "月掩织女一 观测记录 #66：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-29T03:42:00Z",
+      "observer": "值班员乙",
+      "rating": 5,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0067",
+      "note": "月掩河鼓二 观测记录 #67：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-01T04:19:00Z",
+      "observer": "值班员丙",
+      "rating": 2,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0068",
+      "note": "月掩天关 观测记录 #68：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-04T04:56:00Z",
+      "observer": "值班员丁",
+      "rating": 4,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-09",
+      "id": "obs-0069",
+      "note": "月掩五车二 观测记录 #69：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-07T05:33:00Z",
+      "observer": "值班员甲",
+      "rating": 1,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-10",
+      "id": "obs-0070",
+      "note": "月掩娄宿三 观测记录 #70：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-10T06:10:00Z",
+      "observer": "值班员乙",
+      "rating": 3,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-11",
+      "id": "obs-0071",
+      "note": "月掩氐宿一 观测记录 #71：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-13T06:47:00Z",
+      "observer": "值班员丙",
+      "rating": 5,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-12",
+      "id": "obs-0072",
+      "note": "月掩虚宿一 观测记录 #72：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-16T07:24:00Z",
+      "observer": "值班员丁",
+      "rating": 2,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-01",
+      "id": "obs-0073",
+      "note": "月掩心宿二 观测记录 #73：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-14T08:01:00Z",
+      "observer": "值班员甲",
+      "rating": 4,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-02",
+      "id": "obs-0074",
+      "note": "月掩角宿一 观测记录 #74：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-17T08:38:00Z",
+      "observer": "值班员乙",
+      "rating": 1,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-03",
+      "id": "obs-0075",
+      "note": "月掩毕宿五 观测记录 #75：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-20T09:15:00Z",
+      "observer": "值班员丙",
+      "rating": 3,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-04",
+      "id": "obs-0076",
+      "note": "月掩轩辕十四 观测记录 #76：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-23T09:52:00Z",
+      "observer": "值班员丁",
+      "rating": 5,
+      "siteID": "site-qiya"
+    },
+    {
+      "eventID": "evt-05",
+      "id": "obs-0077",
+      "note": "月掩北河三 观测记录 #77：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-26T10:29:00Z",
+      "observer": "值班员甲",
+      "rating": 2,
+      "siteID": "site-beiling"
+    },
+    {
+      "eventID": "evt-06",
+      "id": "obs-0078",
+      "note": "月掩织女一 观测记录 #78：云量与遮挡情况已复核。",
+      "observedAt": "2026-01-29T11:06:00Z",
+      "observer": "值班员乙",
+      "rating": 4,
+      "siteID": "site-shuowang"
+    },
+    {
+      "eventID": "evt-07",
+      "id": "obs-0079",
+      "note": "月掩河鼓二 观测记录 #79：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-01T11:43:00Z",
+      "observer": "值班员丙",
+      "rating": 1,
+      "siteID": "site-canglan"
+    },
+    {
+      "eventID": "evt-08",
+      "id": "obs-0080",
+      "note": "月掩天关 观测记录 #80：云量与遮挡情况已复核。",
+      "observedAt": "2026-02-04T12:20:00Z",
+      "observer": "值班员丁",
+      "rating": 3,
+      "siteID": "site-qiya"
+    }
+  ],
+  "seed": 13104,
+  "sessions": {
+    "newInstall": 280,
+    "total": 400,
+    "upgradeFrom23": 120
+  },
+  "sites": [
+    {
+      "altitude": 1380,
+      "id": "site-beiling",
+      "name": "北岭观测台",
+      "region": "虚构省北岭"
+    },
+    {
+      "altitude": 46,
+      "id": "site-shuowang",
+      "name": "朔望馆穹顶",
+      "region": "虚构市朔望区"
+    },
+    {
+      "altitude": 12,
+      "id": "site-canglan",
+      "name": "沧澜湿地",
+      "region": "虚构省沧澜"
+    },
+    {
+      "altitude": 905,
+      "id": "site-qiya",
+      "name": "栖鸦山垭",
+      "region": "虚构省栖鸦"
+    }
+  ],
+  "synthetic": true
+}

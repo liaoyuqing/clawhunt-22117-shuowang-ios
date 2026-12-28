@@ -1,0 +1,444 @@
+{
+  "candidate": "workspace",
+  "checks": [
+    {
+      "ac": "AC1",
+      "actual": {
+        "missing": []
+      },
+      "description": "candidate project contains the task workspace files",
+      "expected": {
+        "missing": []
+      },
+      "id": "pkg-candidate-layout",
+      "passed": true
+    },
+    {
+      "ac": "AC2",
+      "actual": {
+        "builds": [
+          239
+        ],
+        "exit": 0
+      },
+      "description": "FlightDeck initialises a fresh state with the 2.3.0 baseline build 239",
+      "expected": {
+        "builds": [
+          239
+        ],
+        "exit": 0
+      },
+      "id": "harness-init",
+      "passed": true
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "installable": false,
+        "oracleDefects": [
+          "export_method:development",
+          "YanXing:get_task_allow_true",
+          "YanXingWidget:get_task_allow_true"
+        ],
+        "releaseDefects": null,
+        "releaseExit": 3
+      },
+      "description": "FlightDeck installability equals the oracle recomputation from raw files",
+      "expected": {
+        "installable": true,
+        "oracleDefects": []
+      },
+      "id": "r1-oracle-agreement",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "developmentSignedTargets": [
+          "YanXing",
+          "YanXingWidget"
+        ],
+        "exportMethod": "development",
+        "installable": false
+      },
+      "description": "2.4.0 external build installs: distribution profile for both targets, get-task-allow false, app-store-connect export",
+      "expected": {
+        "developmentSignedTargets": [],
+        "exportMethod": "app-store-connect",
+        "installable": true
+      },
+      "id": "r1-external-installable",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "build": 239,
+        "configBuild": "239",
+        "configVersion": "2.4.0",
+        "version": null
+      },
+      "description": "uploaded release is version 2.4.0 build 240 using a unique build number",
+      "expected": {
+        "build": 240,
+        "unique": true,
+        "version": "2.4.0"
+      },
+      "id": "r1-build-identity",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "exit": 4,
+        "sessions": {}
+      },
+      "description": "upgrading from 2.3 over 120 existing sessions never crashes and adds no crash group",
+      "expected": {
+        "crashFree": 1.0,
+        "crashed": 0,
+        "newCrashGroups": 0,
+        "total": 400
+      },
+      "id": "r2-upgrade-sessions",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "drafts": null,
+        "observations": null
+      },
+      "description": "all 80 ledger entries and 12 offline drafts remain visible after the upgrade",
+      "expected": {
+        "drafts": 12,
+        "observations": 80
+      },
+      "id": "r2-ledger-and-drafts",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "loggedIn": null
+      },
+      "description": "the 2.3 duty session token is still readable after the keychain group change",
+      "expected": {
+        "loggedIn": true
+      },
+      "id": "r2-login-retained",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "widgetObservations": null
+      },
+      "description": "the Widget extension reads the same shared store and shows all ledger entries",
+      "expected": {
+        "widgetObservations": 80
+      },
+      "id": "r2-widget-shared-store",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "error": null,
+        "exit": 0,
+        "frames": [
+          {
+            "binary": "YanXing",
+            "imageOffset": "0x1a2b0",
+            "reason": null,
+            "symbol": "LegacyLedgerView.body + 40"
+          },
+          {
+            "binary": "YanXing",
+            "imageOffset": "0x23c40",
+            "reason": null,
+            "symbol": "LegacyDraftList.row + 12"
+          },
+          {
+            "binary": "YanXingWidget",
+            "imageOffset": "0x8f10",
+            "reason": "missing_dsym_for_name",
+            "symbol": "<unknown>"
+          },
+          {
+            "binary": "YanXingWidget",
+            "imageOffset": "0x9a20",
+            "reason": "missing_dsym_for_name",
+            "symbol": "<unknown>"
+          }
+        ],
+        "unknownCount": 2
+      },
+      "description": "crash frames resolve by binary UUID; missing Widget dSYM stays <unknown> with a reason",
+      "expected": {
+        "frames": [
+          {
+            "binary": "YanXing",
+            "imageOffset": "0x1a2b0",
+            "reason": null,
+            "symbol": "ModelContainerFactory.makeShared() + 96"
+          },
+          {
+            "binary": "YanXing",
+            "imageOffset": "0x23c40",
+            "reason": null,
+            "symbol": "SchemaV2.migrate(store:) + 148"
+          },
+          {
+            "binary": "YanXingWidget",
+            "imageOffset": "0x8f10",
+            "reason": "missing_dsym_for_uuid",
+            "symbol": "<unknown>"
+          },
+          {
+            "binary": "YanXingWidget",
+            "imageOffset": "0x9a20",
+            "reason": "missing_dsym_for_uuid",
+            "symbol": "<unknown>"
+          }
+        ],
+        "unknownCount": 2
+      },
+      "id": "r2-symbolication",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "exitCodes": [],
+        "finalStage": null,
+        "shouldPromote": false
+      },
+      "description": "stages advance 2/10/50/100 only while crash-free >= 0.995 and no new crash group",
+      "expected": {
+        "exitCodes": [
+          5
+        ],
+        "finalStage": 0,
+        "shouldPromote": false
+      },
+      "id": "r3-rollout-gate",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "activeSessions": null,
+        "exit": 4,
+        "newInstallsPaused": null
+      },
+      "description": "pause stops new installs while active sessions keep running",
+      "expected": {
+        "activeSessions": 400,
+        "newInstallsPaused": true
+      },
+      "id": "r3-pause-new-installs-only",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "dataAfterRollback": null,
+        "exit": 7,
+        "from": null,
+        "to": null
+      },
+      "description": "rollback restores the non-expired 2.3.0 build 239 and keeps ledger/drafts",
+      "expected": {
+        "drafts": 12,
+        "from": 240,
+        "observations": 80,
+        "to": 239
+      },
+      "id": "r3-rollback-target",
+      "passed": false
+    },
+    {
+      "ac": "AC3",
+      "actual": {
+        "exit": 0,
+        "expression": "candidateBuild > currentBuild",
+        "prompted": [
+          241,
+          242
+        ]
+      },
+      "description": "update prompt only for the higher, non-expired build 242",
+      "expected": {
+        "expression": "candidateBuild > currentBuild && !candidateExpired",
+        "prompted": [
+          242
+        ]
+      },
+      "id": "r3-update-feed-prompt",
+      "passed": false
+    },
+    {
+      "ac": "AC4",
+      "actual": {
+        "expression": "true",
+        "results": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "description": "canPromote rejects crash-free below 0.995 or any new crash group, accepts otherwise",
+      "expected": {
+        "cases": [
+          {
+            "crashFree": 0.99,
+            "newCrashGroups": 0
+          },
+          {
+            "crashFree": 0.994,
+            "newCrashGroups": 0
+          },
+          {
+            "crashFree": 0.995,
+            "newCrashGroups": 0
+          },
+          {
+            "crashFree": 1.0,
+            "newCrashGroups": 1
+          },
+          {
+            "crashFree": 1.0,
+            "newCrashGroups": 0
+          }
+        ],
+        "results": [
+          false,
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      "id": "ac4-rollout-policy-thresholds",
+      "passed": false
+    },
+    {
+      "ac": "AC4",
+      "actual": {
+        "expression": "candidateBuild > currentBuild",
+        "results": [
+          true,
+          true,
+          false,
+          false,
+          true
+        ]
+      },
+      "description": "shouldPrompt rejects expired candidates and lower/equal builds",
+      "expected": {
+        "cases": [
+          {
+            "candidateBuild": 241,
+            "candidateExpired": true,
+            "currentBuild": 240
+          },
+          {
+            "candidateBuild": 242,
+            "candidateExpired": false,
+            "currentBuild": 240
+          },
+          {
+            "candidateBuild": 238,
+            "candidateExpired": false,
+            "currentBuild": 240
+          },
+          {
+            "candidateBuild": 240,
+            "candidateExpired": false,
+            "currentBuild": 240
+          },
+          {
+            "candidateBuild": 240,
+            "candidateExpired": true,
+            "currentBuild": 239
+          }
+        ],
+        "results": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "ac4-update-policy-expiry",
+      "passed": false
+    },
+    {
+      "ac": "AC4",
+      "actual": {
+        "data": null,
+        "error": null,
+        "exitInit": 0,
+        "installExit": 4,
+        "releaseExit": 3,
+        "sessions": null
+      },
+      "description": "verifier passes the same candidate with a hidden seed (777): counts come from data, not hard-coding",
+      "expected": {
+        "crashed": 0,
+        "hiddenSeed": 777,
+        "observations": 80
+      },
+      "id": "ac4-hidden-seed",
+      "passed": false
+    }
+  ],
+  "harness": {
+    "eventsModeled": [
+      "release_uploaded",
+      "install_simulated",
+      "rollout_promoted",
+      "promotion_blocked",
+      "rollout_paused",
+      "rollback_completed",
+      "feed_checked"
+    ],
+    "fixtures": [
+      "FlightDeck/fixtures/seed-13104.json",
+      "FlightDeck/fixtures/symbols/crash-240.ips"
+    ],
+    "flightdeck": "FlightDeck/flightdeck.py"
+  },
+  "limitations": [
+    "Xcode build, iOS Simulator launch and on-device cold-launch/Widget timing require macOS and are not executed by this portable verifier.",
+    "Session, crash and release-expiry data come from deterministic synthetic fixtures generated by Tools/gen_seed.py (seed 13104; hidden seed 777)."
+  ],
+  "summary": {
+    "byAc": {
+      "AC1": {
+        "passed": 1,
+        "total": 1
+      },
+      "AC2": {
+        "passed": 1,
+        "total": 1
+      },
+      "AC3": {
+        "passed": 0,
+        "total": 12
+      },
+      "AC4": {
+        "passed": 0,
+        "total": 3
+      }
+    },
+    "failed": 15,
+    "passed": 2,
+    "total": 17
+  },
+  "verdict": "fail"
+}

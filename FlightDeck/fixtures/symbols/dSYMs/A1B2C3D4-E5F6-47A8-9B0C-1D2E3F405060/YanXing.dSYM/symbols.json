@@ -1,0 +1,10 @@
+{
+  "image": "YanXing",
+  "uuid": "A1B2C3D4-E5F6-47A8-9B0C-1D2E3F405060",
+  "arch": "arm64",
+  "dsym": "2.4.0 (240) fixture",
+  "symbols": {
+    "0x1a2b0": "ModelContainerFactory.makeShared() + 96",
+    "0x23c40": "SchemaV2.migrate(store:) + 148"
+  }
+}

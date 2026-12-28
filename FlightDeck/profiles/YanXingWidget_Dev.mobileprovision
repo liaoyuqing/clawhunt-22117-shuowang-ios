@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Name</key>
+	<string>YanXingWidget_Dev</string>
+	<key>UUID</key>
+	<string>DE700002-0000-4000-8000-000000000004</string>
+	<key>FlightDeckSynthetic</key>
+	<true/>
+	<key>TeamIdentifier</key>
+	<array>
+		<string>SWK7A2M9Q4</string>
+	</array>
+	<key>ExpirationDate</key>
+	<date>2026-12-31T00:00:00Z</date>
+	<key>Entitlements</key>
+	<dict>
+		<key>application-identifier</key>
+		<string>SWK7A2M9Q4.cn.shuowang.yanxing.widget</string>
+		<key>com.apple.developer.team-identifier</key>
+		<string>SWK7A2M9Q4</string>
+		<key>get-task-allow</key>
+		<true/>
+		<key>com.apple.security.application-groups</key>
+		<array>
+			<string>group.cn.shuowang.yanxing.shared</string>
+			<string>group.cn.shuowang.yanxing.widget</string>
+		</array>
+		<key>keychain-access-groups</key>
+		<array>
+			<string>SWK7A2M9Q4.cn.shuowang.yanxing</string>
+			<string>SWK7A2M9Q4.group.cn.shuowang.yanxing</string>
+			<string>SWK7A2M9Q4.cn.shuowang.yanxing.shared</string>
+		</array>
+	</dict>
+	<key>DeveloperCertificates</key>
+	<array/>
+</dict>
+</plist>

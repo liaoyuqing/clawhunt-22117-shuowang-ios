@@ -1,0 +1,7 @@
+{
+  "name": "07-promote-any-crash",
+  "defect": "RolloutPolicy.canPromote always returns true, so a low crash-free ratio or a new crash group still promotes.",
+  "kills": [
+    "ac4-rollout-policy-thresholds"
+  ]
+}

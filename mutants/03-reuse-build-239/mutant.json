@@ -1,0 +1,7 @@
+{
+  "name": "03-reuse-build-239",
+  "defect": "2.4.0 reuses the existing build number 239.",
+  "kills": [
+    "r1-build-identity"
+  ]
+}

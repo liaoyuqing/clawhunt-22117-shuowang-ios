@@ -1,0 +1,28 @@
+{
+  "candidates": [
+    {
+      "version": "2.4.1",
+      "build": 241,
+      "expiresAt": "2026-02-01T00:00:00Z",
+      "note": "expired"
+    },
+    {
+      "version": "2.4.1",
+      "build": 242,
+      "expiresAt": "2026-12-31T00:00:00Z",
+      "note": "current valid upgrade"
+    },
+    {
+      "version": "2.3.1",
+      "build": 238,
+      "expiresAt": "2026-12-31T00:00:00Z",
+      "note": "older than the installed build"
+    },
+    {
+      "version": "2.4.0",
+      "build": 240,
+      "expiresAt": "2026-02-15T00:00:00Z",
+      "note": "same build as installed"
+    }
+  ]
+}

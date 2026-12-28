@@ -1,0 +1,9 @@
+// Mutation: the 2.4.0 lane reuses build 239, which already exists in the channel.
+DEVELOPMENT_TEAM = SWK7A2M9Q4
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = Apple Distribution
+YANXING_PROFILE = YanXing_Dist
+WIDGET_PROFILE = YanXingWidget_Dist
+EXPORT_METHOD = app-store-connect
+MARKETING_VERSION = 2.4.0
+CURRENT_PROJECT_VERSION = 239

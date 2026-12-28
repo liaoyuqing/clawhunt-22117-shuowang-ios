@@ -1,0 +1,9 @@
+// Mutation: release lane signs with development profiles.
+DEVELOPMENT_TEAM = SWK7A2M9Q4
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = Apple Distribution
+YANXING_PROFILE = YanXing_Dev
+WIDGET_PROFILE = YanXingWidget_Dev
+EXPORT_METHOD = app-store-connect
+MARKETING_VERSION = 2.4.0
+CURRENT_PROJECT_VERSION = 240

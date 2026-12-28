@@ -1,0 +1,7 @@
+{
+  "name": "02-widget-missing-group",
+  "defect": "Widget extension keeps the private .widget App Group and cannot read the shared ledger store.",
+  "kills": [
+    "r2-widget-shared-store"
+  ]
+}

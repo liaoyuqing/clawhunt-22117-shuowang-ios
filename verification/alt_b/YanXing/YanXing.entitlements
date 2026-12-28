@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.cn.shuowang.yanxing</string>
+	</array>
+	<key>keychain-access-groups</key>
+	<array>
+		<string>SWK7A2M9Q4.cn.shuowang.yanxing</string>
+		<string>SWK7A2M9Q4.group.cn.shuowang.yanxing</string>
+	</array>
+</dict>
+</plist>
+

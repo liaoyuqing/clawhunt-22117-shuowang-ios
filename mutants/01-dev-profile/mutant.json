@@ -1,0 +1,8 @@
+{
+  "name": "01-dev-profile",
+  "defect": "Release lane uses the two development profiles (get-task-allow true).",
+  "kills": [
+    "r1-oracle-agreement",
+    "r1-external-installable"
+  ]
+}

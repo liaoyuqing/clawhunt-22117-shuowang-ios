@@ -1,0 +1,8 @@
+{
+  "name": "05-migration-deletes-store",
+  "defect": "Migration deletes the existing ledger rows instead of preserving them.",
+  "kills": [
+    "r2-ledger-and-drafts",
+    "ac4-hidden-seed"
+  ]
+}

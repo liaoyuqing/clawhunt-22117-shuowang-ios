@@ -1,0 +1,12 @@
+{
+  "builds": [
+    {
+      "releaseId": "rel-239",
+      "version": "2.3.0",
+      "build": 239,
+      "releasedAt": "2025-11-20T00:00:00Z",
+      "expiresAt": "2026-06-30T00:00:00Z",
+      "note": "synthetic 2.3.0 baseline already in the external channel"
+    }
+  ]
+}

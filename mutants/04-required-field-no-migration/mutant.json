@@ -1,0 +1,8 @@
+{
+  "name": "04-required-field-no-migration",
+  "defect": "SchemaV2 adds a non-optional eventID with no default and renames note without originalName; the 2.3 store cannot migrate.",
+  "kills": [
+    "r2-ledger-and-drafts",
+    "r2-widget-shared-store"
+  ]
+}

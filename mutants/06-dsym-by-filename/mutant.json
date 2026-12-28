@@ -1,0 +1,7 @@
+{
+  "name": "06-dsym-by-filename",
+  "defect": "Symbolication picks a dSYM by binary name; a stale same-named dSYM resolves frames with wrong symbols.",
+  "kills": [
+    "r2-symbolication"
+  ]
+}

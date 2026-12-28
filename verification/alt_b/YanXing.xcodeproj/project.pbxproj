@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		221170000000000000000081 /* YanXingWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 221170000000000000000022 /* YanXingWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		221170000000000000000091 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 221170000000000000000041 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 221170000000000000000032;
+			remoteInfo = YanXingWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		221170000000000000000074 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				221170000000000000000081 /* YanXingWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		221170000000000000000021 /* YanXing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YanXing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		221170000000000000000022 /* YanXingWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = YanXingWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		221170000000000000000023 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		221170000000000000000024 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		221170000000000000000011 /* YanXing */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = YanXing;
+			sourceTree = "<group>";
+		};
+		221170000000000000000012 /* YanXingWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = YanXingWidget;
+			sourceTree = "<group>";
+		};
+		221170000000000000000013 /* YanXingKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = YanXingKit;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		221170000000000000000072 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		221170000000000000000076 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		221170000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				221170000000000000000003 /* Config */,
+				221170000000000000000011 /* YanXing */,
+				221170000000000000000012 /* YanXingWidget */,
+				221170000000000000000013 /* YanXingKit */,
+				221170000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		221170000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				221170000000000000000021 /* YanXing.app */,
+				221170000000000000000022 /* YanXingWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		221170000000000000000003 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				221170000000000000000023 /* Release.xcconfig */,
+				221170000000000000000024 /* Debug.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		221170000000000000000031 /* YanXing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 221170000000000000000062 /* Build configuration list for PBXNativeTarget "YanXing" */;
+			buildPhases = (
+				221170000000000000000071 /* Sources */,
+				221170000000000000000072 /* Frameworks */,
+				221170000000000000000073 /* Resources */,
+				221170000000000000000074 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				221170000000000000000092 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				221170000000000000000011 /* YanXing */,
+				221170000000000000000013 /* YanXingKit */,
+			);
+			name = YanXing;
+			productName = YanXing;
+			productReference = 221170000000000000000021 /* YanXing.app */;
+			productType = "com.apple.product-type.application";
+		};
+		221170000000000000000032 /* YanXingWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 221170000000000000000063 /* Build configuration list for PBXNativeTarget "YanXingWidget" */;
+			buildPhases = (
+				221170000000000000000075 /* Sources */,
+				221170000000000000000076 /* Frameworks */,
+				221170000000000000000077 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				221170000000000000000012 /* YanXingWidget */,
+				221170000000000000000013 /* YanXingKit */,
+			);
+			name = YanXingWidget;
+			productName = YanXingWidget;
+			productReference = 221170000000000000000022 /* YanXingWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		221170000000000000000041 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					221170000000000000000031 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					221170000000000000000032 = {
+						CreatedOnToolsVersion = 16.2;
+						EmbedInApplication = YanXing;
+					};
+				};
+			};
+			buildConfigurationList = 221170000000000000000061 /* Build configuration list for PBXProject "YanXing" */;
+			developmentRegion = "zh_CN";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh_CN",
+				Base,
+			);
+			mainGroup = 221170000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 221170000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				221170000000000000000031 /* YanXing */,
+				221170000000000000000032 /* YanXingWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		221170000000000000000073 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		221170000000000000000077 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		221170000000000000000071 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		221170000000000000000075 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		221170000000000000000092 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 221170000000000000000032 /* YanXingWidget */;
+			targetProxy = 221170000000000000000091 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		221170000000000000000051 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		221170000000000000000052 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		221170000000000000000053 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 221170000000000000000024 /* Debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = YanXing/YanXing.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YanXing/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cn.shuowang.yanxing;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		221170000000000000000054 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 221170000000000000000023 /* Release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = YanXing/YanXing.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YanXing/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cn.shuowang.yanxing;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		221170000000000000000055 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 221170000000000000000024 /* Debug.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = YanXingWidget/YanXingWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YanXingWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cn.shuowang.yanxing.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		221170000000000000000056 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 221170000000000000000023 /* Release.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = YanXingWidget/YanXingWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = YanXingWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = cn.shuowang.yanxing.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		221170000000000000000061 /* Build configuration list for PBXProject "YanXing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				221170000000000000000051 /* Debug */,
+				221170000000000000000052 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		221170000000000000000062 /* Build configuration list for PBXNativeTarget "YanXing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				221170000000000000000053 /* Debug */,
+				221170000000000000000054 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		221170000000000000000063 /* Build configuration list for PBXNativeTarget "YanXingWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				221170000000000000000055 /* Debug */,
+				221170000000000000000056 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 221170000000000000000041 /* Project object */;
+}
