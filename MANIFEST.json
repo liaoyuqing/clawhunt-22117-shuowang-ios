@@ -1,5 +1,6 @@
 {
   "files": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
     ".gitignore": "d47f8ba029a2af5bd87a6e31d4bb4b5e8f672fdf42b3a3826c0d34b2b184041e",
     "FlightDeck/fixtures/channel_history.json": "2c7998d8637f0f7922c12afe211c9100b7a10e2fc063a5710ac5c20f90b969f5",
     "FlightDeck/fixtures/feed.json": "9909f42354d8b97e2786983c7de038e32ef61b2f7909add2929314ca85c65ea8",
@@ -14,7 +15,7 @@
     "FlightDeck/profiles/YanXing_Dist.mobileprovision": "cff311179f260ec9cbecdd6bf29da24add5bb7b1a8dba3b61622e95c9cbf58c1",
     "LICENSE": "6259d01278e9540da656153792e27c8de6ad9e505b509fe92e5953a66aa4db93",
     "PROVENANCE.md": "5f8469a09fd1a764f712ec765e846c497698ea7943f316357ee5cd2dc8ded511",
-    "README.md": "2719e8cc96c70c8bf8df4d942684e9fcc170f9e77e6df04453bb7c9475b01adf",
+    "README.md": "9bf267d505086cde7d17d9981e47015023d23c17d651f92270e7f4cdec4adcf9",
     "Tools/check_mutants.py": "5ada1455d81f120e1c26296783b00c47325129c236c4c6ae9b0fa5b171abc346",
     "Tools/check_package.py": "c3d785e7dcc889d8ccf16c70ef199ba55c8f5d969faca7b710e25846dc45ac96",
     "Tools/check_provenance.py": "99932add7b5a9ca729cd74a288a6b52ecd0df8d767a743cd33deedee353c48b8",

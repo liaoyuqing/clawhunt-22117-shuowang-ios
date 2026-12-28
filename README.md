@@ -13,6 +13,7 @@ SwiftUI iOS · 部署排障中等题（pid 22117，seed 13104）。虚构「朔�
 - `verifier/run.py` — 独立 verifier（oracle 只读原始文件复算）；`verifier/REVIEW.md` 为设计复核记录。
 - `Tools/gen_seed.py` — 种子合成器；`Tools/check_package.py`、`check_provenance.py`、`check_mutants.py` 为自检脚本。
 - `scripts/verify.py` — 冷启动复跑（清缓存/状态、两次独立 verifier、变异体、打包自检），写 `verification/cold-start.log`。
+- `.gitattributes` — `* -text` 固定 LF 行尾，避免 Windows `core.autocrlf` 改写文件后 MANIFEST / seed 哈希不符。
 - `verification/` — 真实运行日志与报告；`MANIFEST.json` 为除 `verification/` 外全部核心文件的 SHA-256。
 
 ## 依赖与运行环境
@@ -70,4 +71,3 @@ xcodebuild -project YanXing.xcodeproj -scheme YanXing -configuration Release \
 
 ## 来源与许可
 原创，MIT（代码/夹具）+ CC BY 4.0（题面文本）；授权 AI 模型训练、评测、改写加工与再分发。详见 `PROVENANCE.md` 与 `LICENSE`。seed 13104 全合成的哈希见 `PROVENANCE.md`。
-

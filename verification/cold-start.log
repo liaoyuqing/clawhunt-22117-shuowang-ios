@@ -74,7 +74,7 @@ MUTANTS_KILLED 8/8
 MUTANT_CHECK_OK
 EXIT=0
 $ python Tools/check_package.py
-core_files_checked=99 manifest_entries=99 scanned_text=99
+core_files_checked=100 manifest_entries=100 scanned_text=100
 brief_terms=18/18 mutants=8 profiles=4 fixtures=ok
 seed-13104.json deterministic=yes sha256=f5f80b5ddb8956b819ed3a6c846866c39cab2ea3a5c75ec289c5a79d1b156131
 PACKAGE_OK
